@@ -18,3 +18,5 @@ vim.opt.listchars = { tab = "» ", trail = "·", nbsp = "␣" }
 
 vim.o.cursorline = true
 vim.o.scrolloff = 10
+
+vim.opt.clipboard = "unnamedplus"
