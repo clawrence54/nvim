@@ -312,17 +312,18 @@ end,
 
 	    -- colorschemes
 	    {
-		"folke/tokyonight.nvim",
-		--priority = 1000,
-		config = function()
-		    ---@diognostic disable-next-line: missing-fields
-		    require("tokyonight").setup {
-			stypes = {
-			    comments = { italic = true },
-			},
-		    }
-		    --vim.cmd.colorscheme "tokyonight-storm"
-		end,
+		    "folke/tokyonight.nvim",
+		    --priority = 1000,
+		    config = function()
+			    ---@diognostic disable-next-line: missing-fields
+			    require("tokyonight").setup {
+				    transparent = true,
+				    styles = {
+					    comments = { italic = true },
+				    },
+			    }
+			    --vim.cmd.colorscheme "tokyonight-storm"
+		    end,
 	    },
 
 	    {

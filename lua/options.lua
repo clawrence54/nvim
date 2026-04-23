@@ -1,5 +1,4 @@
 -- All vim.o, vim.g settings
-
 vim.g.mapleader = " "
 vim.g.maplocalleader = " "
 
@@ -9,6 +8,11 @@ vim.o.number = true
 vim.o.relativenumber = true
 
 vim.o.shiftwidth = 8
+
+vim.o.foldenable = true
+vim.o.foldmethod = "marker"
+vim.o.foldmarker = "{{{,}}}"
+vim.o.foldlevelstart = 0
 
 vim.o.splitright = true
 vim.o.splitbelow = true
